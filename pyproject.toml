@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reasoning-trace-loop-compressor"
+version = "0.1.0"
+description = "Detects and compacts repetitive self-doubt loops ('Wait, let me re-verify...') in long reasoning traces via shingle/n-gram similarity while preserving milestone conclusions and state transitions"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [
+    {name = "Ejaj Mahmud", email = "dev@ejajmahmud.com"}
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+]
+dependencies = []
+
+[project.scripts]
+reasoning-trace-loop-compressor = "reasoning_trace_loop_compressor.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["reasoning_trace_loop_compressor*"]
